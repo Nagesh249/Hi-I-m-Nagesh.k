@@ -1,2 +1,3 @@
-# Hi-I-m-Nagesh.k
-I am a DevOps &amp; DevSecOps Specialist with expertise in Java, Python, and Cloud Infrastructure &amp; Security, dedicated to automating workflows, enhancing security, and optimizing cloud-based solutions.  I have hands-on experience with diverse projects that leverage advanced DevOps and security practices to improve system efficiency, scalability, 
+                                                                        Hi I'm Nagesh.k
+                                                                        
+I am a DevOps & DevSecOps Specialist with expertise in Java, Python, and Cloud Infrastructure & Security, dedicated to automating workflows, enhancing security, and optimizing cloud-based solutions.I have hands-on experience with diverse projects that leverage advanced DevOps and security practices to improve system efficiency, scalability, and resilience. My goal is to deliver high-quality, secure software solutions that meet modern standards for performance and reliability. 
